@@ -31,12 +31,3 @@ Follow these instructions to set up and run the project locally on your machine.
 * [Python 3.8+](https://www.python.org/downloads/)
 * [MySQL Server](https://dev.mysql.com/downloads/installer/)
 
----
-
-### 💻 Installation & Setup
-
-#### 1. Download the Project
-Download or clone this repository to your local machine:
-```bash
-git clone [https://github.com/YOUR_USERNAME/YOUR_REPOSITORY_NAME.git](https://github.com/YOUR_USERNAME/YOUR_REPOSITORY_NAME.git)
-cd YOUR_REPOSITORY_NAME
